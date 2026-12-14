@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Roast &amp; Co | Specialty Coffee</title>
+  <meta name="description" content="Roast & Co: specialty coffee, signature drinks and fresh desserts.">
+
+  <!-- Fonts: Fraunces (display), Manrope (body), IBM Plex Sans Arabic (Arabic text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Manrope:wght@400;500;700&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header class="nav" id="top">
+    <a href="#top" class="brand" aria-label="Roast & Co home">
+      <!-- LOGO: replace the span below with <img src="logo.svg" alt="Roast & Co" class="logo-img"> -->
+      <span class="logo-mark" aria-hidden="true">R&amp;C</span>
+      <span class="brand-name">Roast &amp; Co</span>
+    </a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Main">
+      <a href="#menu" data-en="Menu" data-ar="القائمة">Menu</a>
+      <a href="#about" data-en="About" data-ar="من نحن">About</a>
+      <a href="#contact" data-en="Contact" data-ar="تواصل معنا">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="lang-btn" id="lang-toggle" type="button" aria-label="Switch language">عربي</button>
+      <!-- REPLACE: set your WhatsApp number in international format, without + or spaces -->
+      <a class="btn btn-gold btn-sm" href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener"
+         data-en="Order via WhatsApp" data-ar="اطلب عبر واتساب">Order via WhatsApp</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false"
+              aria-controls="nav-links" aria-label="Open menu">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1 data-en="Coffee roasted slowly, served with care."
+            data-ar="قهوة تُحمَّص ببطء وتُقدَّم بعناية.">Coffee roasted slowly, served with care.</h1>
+        <p class="lead"
+           data-en="Small-batch beans, espresso pulled to order, and desserts baked every morning. Come sit a while."
+           data-ar="حبوب مُحمّصة بكميات صغيرة، واسبريسو يُحضَّر عند الطلب، وحلويات تُخبز كل صباح. تفضّل بالجلوس.">Small-batch beans, espresso pulled to order, and desserts baked every morning. Come sit a while.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-gold"
+             data-en="Explore the menu" data-ar="استكشف القائمة">Explore the menu</a>
+          <a href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener" class="btn btn-ghost"
+             data-en="Order via WhatsApp" data-ar="اطلب عبر واتساب">Order via WhatsApp</a>
+        </div>
+      </div>
+
+      <!-- SHOWCASE: placeholder plates. To use photos, add <img> inside each .plate and set object-fit: cover. -->
+      <div class="showcase" aria-label="Featured drinks and desserts">
+        <figure class="plate plate-main">
+          <span class="plate-label" data-en="Smoked Date Cortado" data-ar="كورتادو التمر المدخّن">Smoked Date Cortado</span>
+        </figure>
+        <figure class="plate plate-side plate-top">
+          <span class="plate-label" data-en="Basque Cheesecake" data-ar="تشيز كيك باسكي">Basque Cheesecake</span>
+        </figure>
+        <figure class="plate plate-side plate-bottom">
+          <span class="plate-label" data-en="Pistachio Croissant" data-ar="كرواسان الفستق">Pistachio Croissant</span>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ MENU ============ -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <header class="section-head">
+        <h2 id="menu-title" data-en="The Menu" data-ar="القائمة">The Menu</h2>
+        <p data-en="Prices shown in local currency. Ask about oat, almond or decaf options."
+           data-ar="الأسعار بالعملة المحلية. اسأل عن خيارات الحليب النباتي أو الديكاف.">Prices shown in local currency. Ask about oat, almond or decaf options.</p>
+      </header>
+      <!-- Filled in by script.js -->
+      <div id="menu-root" class="menu-root"></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="about-intro">
+        <h2 id="about-title" data-en="Our Story" data-ar="قصتنا">Our Story</h2>
+        <p data-en="Roast &amp; Co started as a small corner counter with one grinder and a stubborn belief: good coffee should taste like where it came from. We still roast in small batches, still taste every lot, and still know our farmers by name."
+           data-ar="بدأت Roast &amp; Co كمنضدة صغيرة في زاوية الشارع، بمطحنة واحدة وإيمان راسخ بأن القهوة الجيدة يجب أن تحمل طعم مكان نشأتها. ما زلنا نحمّص بكميات صغيرة، ونتذوق كل دفعة، ونعرف مزارعينا بأسمائهم.">Roast &amp; Co started as a small corner counter with one grinder and a stubborn belief: good coffee should taste like where it came from. We still roast in small batches, still taste every lot, and still know our farmers by name.</p>
+      </div>
+
+      <div class="highlights">
+        <article class="highlight">
+          <h3 data-en="Small-batch roasting" data-ar="تحميص بكميات صغيرة">Small-batch roasting</h3>
+          <p data-en="We roast in small lots so every bag is fresh, balanced and traceable."
+             data-ar="نحمّص بكميات صغيرة لتصلك كل عبوة طازجة ومتوازنة وواضحة المصدر.">We roast in small lots so every bag is fresh, balanced and traceable.</p>
+        </article>
+        <article class="highlight">
+          <h3 data-en="Direct-trade beans" data-ar="حبوب تجارة مباشرة">Direct-trade beans</h3>
+          <p data-en="We buy straight from farms and pay fair prices, season after season."
+             data-ar="نشتري مباشرة من المزارع بأسعار عادلة، موسمًا بعد موسم.">We buy straight from farms and pay fair prices, season after season.</p>
+        </article>
+        <article class="highlight">
+          <h3 data-en="Baked every morning" data-ar="يُخبز كل صباح">Baked every morning</h3>
+          <p data-en="Pastries and cakes come out of our own oven before we open the doors."
+             data-ar="المعجنات والكيك تخرج من فرننا الخاص قبل أن نفتح أبوابنا.">Pastries and cakes come out of our own oven before we open the doors.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ VISIT / CONTACT ============ -->
+    <section class="section visit" id="contact" aria-labelledby="visit-title">
+      <div class="visit-col">
+        <h2 id="visit-title" data-en="Visit Us" data-ar="زورونا">Visit Us</h2>
+        <h3 data-en="Opening hours" data-ar="ساعات العمل">Opening hours</h3>
+        <!-- EDIT: update the hours below -->
+        <ul class="hours">
+          <li><span data-en="Saturday – Thursday" data-ar="السبت – الخميس">Saturday – Thursday</span><span dir="ltr">7:00 AM – 11:00 PM</span></li>
+          <li><span data-en="Friday" data-ar="الجمعة">Friday</span><span dir="ltr">9:00 AM – 11:00 PM</span></li>
+        </ul>
+      </div>
+
+      <div class="visit-col">
+        <h3 data-en="Location" data-ar="الموقع">Location</h3>
+        <!-- EDIT: replace with your real address -->
+        <p dir="auto">123 Example Street, Your City</p>
+        <!-- Optional: embed a Google Map here with an <iframe> once you have the link -->
+        <h3 data-en="Get in touch" data-ar="تواصل معنا">Get in touch</h3>
+        <p><a href="tel:+20XXXXXXXXXX" dir="ltr">+20 XXX XXX XXXX</a></p>
+        <p><a href="mailto:hello@roastandco.example">hello@roastandco.example</a></p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="footer-brand">
+      <span class="logo-mark" aria-hidden="true">R&amp;C</span>
+      <span class="brand-name">Roast &amp; Co</span>
+    </div>
+    <ul class="social" aria-label="Social media">
+      <!-- EDIT: set your real profile URLs -->
+      <li><a href="https://wa.me/20XXXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a></li>
+      <li><a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://facebook.com/yourpage" target="_blank" rel="noopener">Facebook</a></li>
+      <li><a href="https://tiktok.com/@yourhandle" target="_blank" rel="noopener">TikTok</a></li>
+    </ul>
+    <p class="copy">© <span id="year"></span> Roast &amp; Co. <span data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
